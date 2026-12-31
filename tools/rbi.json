@@ -1,0 +1,164 @@
+{
+ "rules": {
+  "Foreign Exchange Management (Non-debt Instruments) Rules, 2019": {
+   "page": "bs_viewcontent.aspx?Id=5083",
+   "title": "Foreign Exchange Management (Non-debt Instruments) Rules, 2019"
+  },
+  "Foreign Exchange Management (Overseas Investment) Rules, 2022": {
+   "page": "bs_viewcontent.aspx?Id=5087",
+   "title": "Foreign Exchange Management (Overseas Investment) Rules, 2022"
+  },
+  "Foreign Exchange Management (Current Account Transactions) Rules, 2000": {
+   "page": "bs_viewcontent.aspx?Id=5084",
+   "title": "Foreign Exchange Management (Current Account Transactions) Rules, 2000"
+  },
+  "Foreign Exchange (Compounding Proceedings) Rules, 2024": {
+   "page": "bs_viewcontent.aspx?Id=5082",
+   "title": "Foreign Exchange (Compounding Proceedings) Rules, 2024"
+  },
+  "Foreign Exchange (Authentication of Documents) Rules, 2000": {
+   "page": "bs_viewcontent.aspx?Id=5092",
+   "title": "Foreign Exchange (Authentication of Documents) Rules, 2000"
+  },
+  "Foreign Exchange Management (Encashment of Draft, Cheque, Instrument and Payment of Interest) Rules, 2000": {
+   "page": "bs_viewcontent.aspx?Id=5093",
+   "title": "Foreign Exchange Management (Encashment of Draft, Cheque, Instrument and payment of interest) Rules, 2000"
+  }
+ },
+ "regulations": {
+  "Authorised Persons, 2026": {
+   "page": "NotificationUser.aspx?Id=13444&Mode=0",
+   "title": "Foreign Exchange Management (Authorised Persons) Regulations, 2026"
+  },
+  "Borrowing and Lending, 2018": {
+   "page": "NotificationUser.aspx?Id=11441&Mode=0",
+   "title": "Foreign Exchange Management (Borrowing and Lending) Regulations, 2018"
+  },
+  "Cross Border Merger, 2018": {
+   "page": "NotificationUser.aspx?Id=11235&Mode=0",
+   "title": "Foreign Exchange Management (Cross Border Merger) Regulations, 2018"
+  },
+  "Debt Instruments, 2019": {
+   "page": "NotificationUser.aspx?Id=12099&Mode=0",
+   "title": "Foreign Exchange Management (Debt Instruments) Regulations, 2019"
+  },
+  "Deposit, 2016": {
+   "page": "NotificationUser.aspx?Id=10325&Mode=0",
+   "title": "Foreign Exchange Management (Deposit) Regulations, 2016"
+  },
+  "Export and Import of Currency, 2015": {
+   "page": "NotificationUser.aspx?Id=10255&Mode=0",
+   "title": "Foreign Exchange Management (Export and import of currency) Regulations, 2015"
+  },
+  "Export and Import of Goods and Services, 2026": {
+   "page": "NotificationUser.aspx?Id=13277&Mode=0",
+   "title": "Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026"
+  },
+  "Foreign Currency Accounts by a Person Resident in India, 2015": {
+   "page": "NotificationUser.aspx?Id=10444&Mode=0",
+   "title": "Foreign Exchange Management (Foreign currency accounts by a person resident in India) Regulations, 2015"
+  },
+  "Foreign Exchange Derivative Contracts, 2000": {
+   "page": "NotificationUser.aspx?Id=12100&Mode=0",
+   "title": "Foreign Exchange Management (Foreign exchange derivative contracts) Regulations, 2000"
+  },
+  "Guarantees, 2026": {
+   "page": "NotificationUser.aspx?Id=13269&Mode=0",
+   "title": "Foreign Exchange Management (Guarantees) Regulations, 2026"
+  },
+  "Insurance, 2015": {
+   "page": "NotificationUser.aspx?Id=10265&Mode=0",
+   "title": "Foreign Exchange Management (Insurance) Regulations, 2015"
+  },
+  "International Financial Services Centre, 2015": {
+   "page": "NotificationUser.aspx?Id=12098&Mode=0",
+   "title": "Foreign Exchange Management (International Financial Services Centre) Regulations, 2015"
+  },
+  "Manner of Receipt and Payment, 2023": {
+   "page": "NotificationUser.aspx?Id=12579&Mode=0",
+   "title": "Foreign Exchange Management (Manner of Receipt and Payment) Regulations, 2023"
+  },
+  "Margin for Derivative Contracts, 2020": {
+   "page": "NotificationUser.aspx?Id=12097&Mode=0",
+   "title": "Foreign Exchange Management (Margin for Derivative Contracts) Regulations, 2020"
+  },
+  "Mode of Payment and Reporting of Non-Debt Instruments, 2019": {
+   "page": "NotificationUser.aspx?Id=11723&Mode=0",
+   "title": "Foreign Exchange Management (Mode of Payment and Reporting of Non-Debt Instruments) Regulations, 2019"
+  },
+  "Overseas Investment, 2022": {
+   "page": "NotificationUser.aspx?Id=12380&Mode=0",
+   "title": "Foreign Exchange Management (Overseas Investment) Regulations, 2022"
+  },
+  "Permissible Capital Account Transactions, 2000": {
+   "page": "NotificationUser.aspx?Id=155&Mode=0",
+   "title": "Foreign Exchange Management (Permissible capital account transactions) Regulations, 2000"
+  },
+  "Possession and Retention of Foreign Currency, 2015": {
+   "page": "NotificationUser.aspx?Id=10262&Mode=0",
+   "title": "Foreign Exchange Management (Possession and Retention of Foreign Currency) Regulations, 2015"
+  },
+  "Realisation, Repatriation and Surrender of Foreign Exchange, 2015": {
+   "page": "NotificationUser.aspx?Id=10258&Mode=0",
+   "title": "Foreign Exchange Management (Realisation, repatriation and surrender of foreign exchange) Regulations, 2015"
+  },
+  "Regularization of Assets Held Abroad, 2015": {
+   "page": "NotificationUser.aspx?Id=10052&Mode=0",
+   "title": "Foreign Exchange Management (Regularization of assets held abroad by a person resident in India) Regulations, 2015"
+  },
+  "Remittance of Assets, 2016": {
+   "page": "NotificationUser.aspx?Id=10326&Mode=0",
+   "title": "Foreign Exchange Management (Remittance of Assets) Regulations, 2016"
+  }
+ },
+ "notifications": {
+  "Debt Instruments (Fifth Amendment) Regulations, FEMA 396(5)": {
+   "id": 13780,
+   "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026"
+  },
+  "Export and Import of Goods and Services (Second Amendment) Regulations, FEMA 23(R)/(2)": {
+   "id": 13750,
+   "title": "Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026"
+  },
+  "Export and Import of Goods and Services (Amendment) Regulations, FEMA 23(R)/(1)": {
+   "id": 13714,
+   "title": "Foreign Exchange Management (Export and Import of Goods and Services) (Amendment) Regulations, 2026"
+  },
+  "Deposit (Sixth Amendment) Regulations, FEMA 5(R)(6)": {
+   "id": 13553,
+   "title": "Foreign Exchange Management (Deposit) (Sixth Amendment) Regulations, 2026"
+  },
+  "Mode of Payment and Reporting of Non-Debt Instruments (Amendment) Regulations, FEMA 395(4)": {
+   "id": 13484,
+   "title": "Foreign Exchange Management (Mode of Payment and Reporting of Non-Debt Instruments) (Amendment) Regulations, 2026"
+  },
+  "Export of Goods and Services (First Amendment) Regulations, FEMA 23(R)/(8)": {
+   "id": 13467,
+   "title": "Foreign Exchange Management (Export of Goods and Services) (First Amendment) Regulations, 2026"
+  },
+  "Cross Border Merger (Amendment) Regulations, FEMA 389(1)": {
+   "id": 13466,
+   "title": "Foreign Exchange Management (Cross Border Merger) (Amendment) Regulations, 2026"
+  },
+  "Authorised Persons Regulations, FEMA 401": {
+   "id": 13444,
+   "title": "Foreign Exchange Management (Authorised Persons) Regulations, 2026"
+  },
+  "Export and Import of Currency (Amendment) Regulations, FEMA 6(R)(5)": {
+   "id": 13337,
+   "title": "Foreign Exchange Management (Export and Import of Currency) (Amendment) Regulations, 2026"
+  },
+  "Borrowing and Lending (First Amendment) Regulations, FEMA 3(R)(5)": {
+   "id": 13306,
+   "title": "Foreign Exchange Management (Borrowing and Lending) (First Amendment) Regulations, 2026"
+  },
+  "Export and Import of Goods and Services Regulations, from 1 October, FEMA 23(R)": {
+   "id": 13277,
+   "title": "Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026"
+  },
+  "Guarantees Regulations, FEMA 8(R)": {
+   "id": 13269,
+   "title": "Foreign Exchange Management (Guarantees) Regulations, 2026"
+  }
+ }
+}
