@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..500;1,8..60,400&display=swap">
 <style>
 :root{--ink:#14181f;--blue:#12305a;--mute:#5d646f;--line:#dfe1e5;--pale:#f6f7f8;--black:#070505;--bg:#fff;--ser:"Source Serif 4",Georgia,"Times New Roman",serif}
-*{box-sizing:border-box;min-width:0}html{scroll-padding-top:98px}
+*{box-sizing:border-box;min-width:0}html{--b:88px;scroll-padding-top:calc(var(--b) + 58px)}@media(max-height:480px){html{--b:44px}#bar i{display:none!important}}
 body{margin:0;color-scheme:light;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 .w{max-width:1080px;margin:auto;padding-inline:clamp(20px,4vw,32px)}
 h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}h2,h3{font-family:var(--ser);font-weight:400;text-wrap:balance}
@@ -41,9 +41,9 @@ h1 span{display:block;font:italic 400 clamp(17px,1.9vw,23px)/1.3 var(--ser);marg
 
 
 
-#bar{position:fixed;inset:0 0 auto;height:40px;z-index:3;background:var(--black);color:#fff;overflow:hidden;visibility:hidden;opacity:0;transition:opacity .15s}#bar.on{visibility:visible;opacity:1}
-#bar .w{height:100%;display:flex;align-items:center;font:400 21px/1 Marcellus,Optima,"Palatino Linotype",serif}#bar img{position:absolute;right:0;top:0;height:100%;width:190px;object-fit:cover;object-position:60% 45%;filter:brightness(1.07);-webkit-mask-image:linear-gradient(90deg,#0000,#000 45%);mask-image:linear-gradient(90deg,#0000,#000 45%)}
-nav{background:var(--blue);position:sticky;top:40px;z-index:2}#tabs{display:flex;gap:2px}#tabs a:first-child{margin-left:-14px}
+#bar{position:fixed;inset:0 0 auto;height:var(--b);z-index:3;background:var(--black);color:#fff;overflow:hidden;visibility:hidden;opacity:0;transition:opacity .15s}#bar.on{visibility:visible;opacity:1}
+#bar i{display:block;font:italic 400 14px/1.3 var(--ser);margin-top:6px;color:#e8c578}#bar .w{height:100%;display:flex;flex-direction:column;justify-content:center;font:400 30px/1 Marcellus,Optima,"Palatino Linotype",serif}#bar img{position:absolute;right:0;top:0;height:100%;width:clamp(230px,30vw,320px);object-fit:cover;object-position:60% 40%;filter:brightness(1.07);-webkit-mask-image:linear-gradient(90deg,#0000,#000 45%);mask-image:linear-gradient(90deg,#0000,#000 45%)}
+nav{background:var(--blue);position:sticky;top:var(--b);z-index:2}#tabs{display:flex;gap:2px}#tabs a:first-child{margin-left:-14px}
 #tabs a{flex:none;color:#e4e9f1;text-decoration:none;font-size:15px;padding:13px 14px 12px}#tabs a:hover{background:#1e437a}
 #tabs a[aria-current]{background:#fff;color:var(--blue);font-weight:600;box-shadow:inset 0 3px #c79a3b}#tabs small{font-size:13px;margin-left:5px;color:inherit;opacity:.85;font-weight:400}
 #tabs svg{width:15px;height:15px;fill:currentColor;margin-right:6px;vertical-align:-2px}
@@ -88,7 +88,7 @@ article summary{grid-template-columns:minmax(0,1fr) 14px;gap:2px 14px;padding:12
 <div class="intro"><div class="w"><p>An initiative to share legal and regulatory updates in India.</p><p id="asof"></p><button id="check" hidden>Check for new updates</button><p id="msg" role="status" hidden></p></div></div>
 
 <dialog id="pop" aria-labelledby="poph"><div class="in"><h2 id="poph" tabindex="-1"></h2><ul id="popl"></ul><p class="more" id="popm" hidden></p><button id="popx">Close</button></div></dialog>
-<div id="bar" aria-hidden="true"><div class="w">LexWatch</div><img alt=""></div>
+<div id="bar" aria-hidden="true"><div class="w">LexWatch<i>Keeping time with the law</i></div><img alt=""></div>
 <nav aria-label="Practice areas"><div class="w scroll" id="tabs"></div></nav>
 <main class="w">
   <div id="subs" role="navigation" aria-label="Sections" hidden></div><section id="lib" hidden></section>
