@@ -21,20 +21,21 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..500;1,8..60,400&display=swap">
 <style>
 :root{--ink:#14181f;--blue:#12305a;--mute:#5d646f;--line:#dfe1e5;--pale:#f6f7f8;--black:#070505;--bg:#fff;--ser:"Source Serif 4",Georgia,"Times New Roman",serif}
-*{box-sizing:border-box;min-width:0}html{--b:124px;scroll-padding-top:calc(var(--b) + 58px)}
+*{box-sizing:border-box;min-width:0}html{--b:124px;scroll-padding-top:calc(var(--b) + 58px)}@media(max-width:560px){html{--b:116px}}
 body{margin:0;color-scheme:light;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 .w{max-width:1080px;margin:auto;padding-inline:clamp(20px,4vw,32px)}
 h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}h2,h3{font-family:var(--ser);font-weight:400;text-wrap:balance}
 a{color:var(--blue);text-decoration-color:#a9b4c6;text-underline-offset:3px}a:hover{text-decoration-color:currentColor}
 button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border:0;background:none;padding:0}
 :focus-visible{outline:2px solid var(--blue);outline-offset:2px}.scroll{overflow-x:auto;scrollbar-width:none}[hidden]{display:none!important}
-header{background:var(--black);color:#fff;position:sticky;top:0;height:var(--b);z-index:4;overflow:hidden;border-bottom:2px solid #c79a3b}
-header img{position:absolute;right:0;top:0;height:100%;width:clamp(250px,34vw,420px);object-fit:cover;object-position:60% 38%;filter:brightness(1.07);-webkit-mask-image:linear-gradient(90deg,#0000,#000 45%);mask-image:linear-gradient(90deg,#0000,#000 45%)}
-header .w{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center}
-h1{font:400 clamp(36px,4vw,44px)/1 Marcellus,Optima,"Palatino Linotype",serif}
-h1 span{display:block;font:italic 400 clamp(15px,1.5vw,17px)/1.3 var(--ser);margin-top:6px;color:#e8c578}
-header .by{font:italic 400 13.5px/1.3 var(--ser);margin-top:5px;color:#dcd7cf}
-@media(max-height:480px){html{--b:48px}h1{font-size:28px}h1 span,header .by{display:none}}
+header{--f:clamp(42px,11.3vw,72px);--t:clamp(212px,25vw,320px);--i:calc(var(--t)*1.32);--p:calc(max(0px,(100vw - 1080px)/2) + clamp(20px,4vw,32px));--l:max(100vw - var(--i)*2.012,var(--p) + var(--f)*4.43 + 8px - var(--i)*.805);background:var(--black);color:#fff;position:sticky;top:calc(var(--b) - var(--t) - 2px);z-index:4;overflow:hidden;overflow:clip;border-bottom:2px solid #c79a3b}
+header .by{position:absolute;bottom:clamp(10px,1.3vw,18px);left:calc(var(--l) + var(--i)*.925);transform:translateX(-100%);white-space:nowrap;font:italic 400 clamp(13.5px,1.2vw,16px)/1.3 var(--ser);color:#dcd7cf}
+header img{position:absolute;height:var(--i);width:auto;max-width:none;top:calc((var(--t) - var(--i))*.42);left:var(--l);filter:brightness(1.07);-webkit-mask-image:linear-gradient(90deg,#0000 20%,#000 40%);mask-image:linear-gradient(90deg,#0000 20%,#000 40%)}
+header .w{position:relative;height:var(--t);display:flex;flex-direction:column;justify-content:center}
+h1{font:400 var(--f)/1 Marcellus,Optima,"Palatino Linotype",serif}
+h1 span{display:block;font:italic 400 clamp(17px,1.9vw,23px)/1.3 var(--ser);margin-top:12px;color:#e8c578}
+.ph{position:sticky;top:calc(var(--b)/2 - var(--t)*.42);height:0}h1{position:sticky;top:4px}
+@media(max-width:560px){header{--i:calc(var(--t)*1.02)}}@media(max-height:480px){html{--b:48px}header{--f:38px}h1 span,header .by{display:none}}
 .intro{border-bottom:1px solid var(--line);font-size:14px;color:var(--mute)}.intro .w{display:flex;flex-wrap:wrap;gap:2px 28px;align-items:center;padding-block:11px}#asof{margin-left:auto}
 #check{color:var(--blue);font-weight:600;min-height:32px}#check:disabled{opacity:.6;cursor:wait}#msg{flex-basis:100%;color:var(--ink);padding-top:4px}
 .ext h2{font-size:20px;line-height:1.25}
@@ -81,9 +82,9 @@ article summary{grid-template-columns:minmax(0,1fr) 14px;gap:2px 14px;padding:12
 <body>
 
 
-<header><img alt="Close-up of a mechanical watch with its gold gears visible" src="hero.jpg"><div class="w">
+<header><div class="ph"><img alt="Close-up of a mechanical watch with its gold gears visible" src="hero.jpg"></div><div class="w">
   <h1>LexWatch <span>Keeping time with the law</span></h1>
-<p class="by">by Sumit Chandhok</p></div></header>
+</div><p class="by">by Sumit Chandhok</p></header>
 <nav aria-label="Practice areas"><div class="w scroll" id="tabs"></div></nav>
 <div class="intro"><div class="w"><p>An initiative to share legal and regulatory updates in India.</p><p id="asof"></p><button id="check" hidden>Check for new updates</button><p id="msg" role="status" hidden></p></div></div>
 
