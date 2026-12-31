@@ -4,7 +4,7 @@ import fs from 'node:fs';import vm from 'node:vm';import path from 'node:path';i
 const root=path.join(path.dirname(fileURLToPath(import.meta.url)),'..'),out=path.join(root,'index.html');
 const die=m=>{console.error('STOPPED, nothing changed: '+m);process.exit(1)};
 const OFF=/^https:\/\/([^/\s"'<>]+\.)?(gov\.in|nic\.in|rbi\.org\.in)(\/[^\s"'<>]*)?$/;
-const AREAS=['legal','company','securities','fema','labour','gift'];
+const AREAS=['legal','disputes','company','ibc','securities','fema','labour','gift','property'];
 const read=h=>{
   const m=[...h.matchAll(/<script>([\s\S]*?)<\/script>/g)];if(m.length!==1)die('expected one script, found '+m.length);
   const js=m[0][1];try{new vm.Script(js)}catch(e){die('script error: '+e.message)}
