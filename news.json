@@ -2,6 +2,12 @@
  "source": "Press Information Bureau, Government of India",
  "items": [
   {
+   "id": 2358314,
+   "t": "IEPFA Successfully Clears Dividend Payment Backlog, Disburses ₹188 Crore in Two Months",
+   "m": "Ministry of Corporate Affairs",
+   "d": "2027-01-01"
+  },
+  {
    "id": 2358126,
    "t": "Shri Sunil Kumar Singh takes charge as Chairman, Central Board of Direct Taxes, Department of Revenue, Ministry of Finance",
    "m": "Ministry of Finance",
@@ -23,12 +29,6 @@
    "id": 2357710,
    "t": "NLMC issues RFP for e-auction of 17 residential properties in prime locations of New Delhi and Mumbai",
    "m": "Ministry of Finance",
-   "d": "2026-12-31"
-  },
-  {
-   "id": 2357709,
-   "t": "Year-End Review 2026",
-   "m": "Ministry of Labour & Employment",
    "d": "2026-12-31"
   }
  ]
