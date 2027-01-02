@@ -2,6 +2,12 @@
  "source": "Press Information Bureau, Government of India",
  "items": [
   {
+   "id": 2358494,
+   "t": "PM disburses incentives worth around ₹3,900 crore under Pradhan Mantri Viksit Bharat Rozgar Yojana, distributes over 71,000 appointment letters to newly appointed youth at 21st Rozgar Mela",
+   "m": "Ministry of Labour & Employment",
+   "d": "2027-01-02"
+  },
+  {
    "id": 2358314,
    "t": "IEPFA Successfully Clears Dividend Payment Backlog, Disburses ₹188 Crore in Two Months",
    "m": "Ministry of Corporate Affairs",
@@ -22,12 +28,6 @@
   {
    "id": 2357716,
    "t": "Monthly Review of Accounts of Government of India up to November 2026(FY 2026-27)",
-   "m": "Ministry of Finance",
-   "d": "2026-12-31"
-  },
-  {
-   "id": 2357710,
-   "t": "NLMC issues RFP for e-auction of 17 residential properties in prime locations of New Delhi and Mumbai",
    "m": "Ministry of Finance",
    "d": "2026-12-31"
   }
